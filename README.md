@@ -1,19 +1,19 @@
-Customer Shopping Behavior Analysis — Data Analytics Project
+<H1>Customer Shopping Behavior Analysis — Data Analytics Project</H1>
 
-📝 Overview
+<h2>📝 Overview</h2>
 
 This project explores customer shopping behavior using a real-world transactional dataset.
 It covers the complete data analytics lifecycle — from loading and cleaning data in Python, performing Exploratory Data Analysis (EDA), running SQL queries in a relational database, visualizing insights in Power BI, and presenting business findings through a report and presentation.
 
 The goal of this project is to identify spending patterns, customer segments, product performance, and behavior trends that support data-driven business decisions.
 
-📂 Dataset
+<h2>📂 Dataset</h2>
 
 Rows: ~3900
 
 Columns: 18
 
-Contains:
+<h2>Contains:</h2>
 
 Customer demographics (Age, Gender, Location, Subscription Status)
 
@@ -25,14 +25,14 @@ Missing Values: Present in the Review Rating column and handled during cleaning.
 
 Note: Dataset is included (or provide instructions if unavailable).
 
-🛠 Tools & Technologies
+<h2>🛠 Tools & Technologies</h2>
 Task	Tools Used
 Data Loading, Cleaning, EDA	Python, Pandas, NumPy, Matplotlib/Seaborn
 Database Analysis	PostgreSQL / MySQL / SQL Server
 Data Visualization	Power BI
 Presentation	Gamma App
 Documentation	Markdown
-🔍 Project Steps
+<h2>🔍 Project Steps</h2>
 1. Data Loading (Python)
 
 Imported the dataset using pandas
@@ -107,7 +107,7 @@ Summarized insights in a written analytical report
 
 Designed a presentation using Gamma to communicate results and recommendations
 
-📈 Key Results & Insights
+<h2>📈 Key Results & Insights</h2>
 
 Identified the most profitable customer demographics
 
